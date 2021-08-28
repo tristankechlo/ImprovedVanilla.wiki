@@ -1,1 +1,1 @@
-Currently added structures
+Find all added structures [here](https://github.com/tristankechlo/ImprovedVanilla/wiki/Structures)
