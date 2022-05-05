@@ -24,3 +24,5 @@ any color of wool generates 4 strings
 ![golden_horse_armor](https://i.ibb.co/FxrNxM1/golden-horse-armor.png)  
 ## Diamond Horse Armor
 ![diamond_horse_armor](https://i.ibb.co/dQ169XM/diamond-horse-armor.png)  
+## Gilded Blackstone
+![gilded_blackstone](https://i.ibb.co/Zh3NSZk/gilded-blackstone.png)
