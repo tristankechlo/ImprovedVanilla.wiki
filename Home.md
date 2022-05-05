@@ -7,7 +7,7 @@ any sapling works
 ## Crying Obsidian
 8 obsidian and one ghast tear create 8 crying obsidian  
 ![crying_obsidian](https://i.ibb.co/mhtBnMW/crying-obsidian.png)  
-## Wool
+## Strings from Wool
 any color of wool generates 4 strings  
 ![wool](https://i.ibb.co/ynyqQJT/wool.gif)  
 ## Bell
