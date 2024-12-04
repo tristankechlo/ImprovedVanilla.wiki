@@ -1,4 +1,4 @@
-# Recipes that were added in mod version 1.6.0
+**Recipes that were added in mod version 1.6.0**
 all recipes use as many forge and minecraft itemtags as possible to be the most compatible with other mods
 
 ## Dead bush
